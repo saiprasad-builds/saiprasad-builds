@@ -2,226 +2,799 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>E Saiprasad Dora | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4f3ef">
+<title>E Saiprasad Dora | Developer Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#0b0f1a;--card:#141a2b;--line:#222b45;--tx:#e8ecf8;--mut:#8f9ac0;--a:#7c5cff;--b:#00d4ff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
-a{color:inherit;text-decoration:none}
-.grad{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:#0b0f1acc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav b{font-size:1.1rem}nav div a{margin-left:20px;color:var(--mut);font-size:.95rem}nav div a:hover{color:var(--b)}
-section{padding:80px 6%;max-width:1100px;margin:auto}
-h2{font-size:2rem;margin-bottom:30px}
-.hero{display:flex;gap:50px;align-items:center;flex-wrap:wrap-reverse;min-height:80vh}
-.hero .t{flex:1;min-width:280px}
-.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.15}
-.type{color:var(--b);font-size:1.3rem;margin:12px 0;min-height:2em;font-weight:600}
-.hero p{color:var(--mut);max-width:520px}
-.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:12px 24px;border-radius:30px;font-weight:600;border:1px solid var(--a);transition:.25s;display:inline-block}
-.btn.p{background:linear-gradient(90deg,var(--a),var(--b));border:0;color:#fff}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #7c5cff55}
-.photo{width:270px;height:270px;border-radius:50%;padding:5px;background:conic-gradient(var(--a),var(--b),var(--a));animation:spin 8s linear infinite;cursor:pointer;position:relative;margin:auto}
-.photo .in{width:100%;height:100%;border-radius:50%;background:var(--card);overflow:hidden;display:grid;place-items:center;animation:spin 8s linear infinite reverse;font-size:4rem;font-weight:700}
-.photo img{width:100%;height:100%;object-fit:cover;display:block}
-@keyframes spin{to{transform:rotate(360deg)}}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-top:30px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
-.stat b{font-size:1.8rem;display:block}.stat span{color:var(--mut);font-size:.85rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:var(--a);box-shadow:0 12px 30px #7c5cff30}
-.skill{margin-bottom:16px}.skill div{display:flex;justify-content:space-between;font-size:.92rem;margin-bottom:6px}
-.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden}
-.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));border-radius:8px;transition:width 1.4s ease}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{padding:10px 18px;background:var(--card);border:1px solid var(--line);border-radius:30px;font-size:.93rem;transition:.25s}
-.chip:hover{border-color:var(--b);color:var(--b);transform:scale(1.06)}
-.proj .ic{font-size:2.2rem}.proj h3{margin:8px 0}.proj p{color:var(--mut);font-size:.93rem}
-.tags{margin:14px 0;display:flex;gap:8px;flex-wrap:wrap}.tags span{font-size:.75rem;padding:4px 10px;border-radius:20px;background:#7c5cff22;color:#b7a6ff}
-.proj a{color:var(--b);font-weight:600;font-size:.92rem}
-/* Visible by default so preview always works; animation is progressive enhancement */
-.rev{opacity:1;transform:none;transition:opacity .8s,transform .8s}
-.rev.pending{opacity:0;transform:translateY(30px)}
-.rev.on{opacity:1;transform:none}
-.contact{text-align:center}.contact p{color:var(--mut);margin-bottom:24px}
-footer{text-align:center;color:var(--mut);padding:30px;border-top:1px solid var(--line);font-size:.85rem}
-@media(max-width:600px){nav div a:not(:last-child){display:none}}
+:root {
+  --paper: #f4f3ef;
+  --ink: #171916;
+  --muted: #777b73;
+  --line: #dedfd8;
+  --green: #b8f36b;
+  --dark: #20241f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shell {
+  width: min(1160px, calc(100% - 48px));
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+.topbar {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font: 800 1rem "Manrope", sans-serif;
+  letter-spacing: -2px;
+}
+
+.brand span {
+  color: #658b39;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav a {
+  font-size: .83rem;
+  color: #656a61;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+.nav .contact-link {
+  border: 1px solid #bfc2b8;
+  padding: 9px 15px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 660px;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 60px;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  font: 500 .72rem "DM Mono", monospace;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: #68745b;
+}
+
+h1 {
+  font: 700 clamp(3.6rem, 7.5vw, 6.6rem)/.99 "Manrope", sans-serif;
+  letter-spacing: -.085em;
+  margin: 27px 0;
+}
+
+h1 em {
+  font-family: Georgia, serif;
+  font-weight: 500;
+}
+
+.role {
+  font: 500 1rem "DM Mono", monospace;
+  color: #52762d;
+  min-height: 28px;
+  margin-bottom: 17px;
+}
+
+.intro {
+  max-width: 560px;
+  color: #686d64;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 19px;
+  border: 1px solid var(--ink);
+  font-size: .84rem;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.button.primary {
+  background: var(--ink);
+  color: white;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 5px 5px 0 var(--green);
+}
+
+/* PROFILE IMAGE */
+
+.hero-side {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 390px);
+}
+
+.portrait-frame {
+  height: 470px;
+  background: #dfe2d7;
+  overflow: hidden;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.portrait-note {
+  position: absolute;
+  bottom: -18px;
+  left: -35px;
+  background: var(--green);
+  padding: 13px 17px;
+  font: 500 .7rem "DM Mono", monospace;
+}
+
+/* SECTIONS */
+
+.section {
+  padding: 105px 0;
+  border-top: 1px solid var(--line);
+}
+
+.section-head {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 30px;
+  margin-bottom: 46px;
+}
+
+.section-no {
+  font: 500 .72rem "DM Mono", monospace;
+  color: #7c8376;
+}
+
+h2 {
+  font: 700 clamp(2.2rem, 4.2vw, 3.7rem)/1.05 "Manrope", sans-serif;
+  letter-spacing: -.07em;
+}
+
+.section-desc {
+  color: var(--muted);
+  max-width: 590px;
+  margin-top: 13px;
+}
+
+/* ABOUT */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.about-copy {
+  font-size: 1.08rem;
+  line-height: 1.9;
+  color: #555b51;
+}
+
+.facts {
+  border-top: 1px solid var(--line);
+}
+
+.fact {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: .88rem;
+}
+
+.fact span:first-child {
+  color: var(--muted);
+}
+
+/* SKILLS */
+
+.skill-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.subhead {
+  font: 600 .76rem "DM Mono", monospace;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #747b6c;
+  margin-bottom: 25px;
+}
+
+.skill-row {
+  margin-bottom: 23px;
+}
+
+.skill-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: .88rem;
+  margin-bottom: 8px;
+}
+
+.track {
+  height: 3px;
+  background: #dedfd8;
+}
+
+.track i {
+  display: block;
+  height: 100%;
+  background: #779d4b;
+  width: var(--level);
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tech {
+  border: 1px solid #d5d8ce;
+  padding: 9px 12px;
+  font-size: .8rem;
+  background: #f8f8f4;
+}
+
+/* AI TOOLS */
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.tool {
+  min-height: 150px;
+  padding: 23px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background .2s;
+}
+
+.tool:hover {
+  background: #e9eee1;
+}
+
+.tool small {
+  font: .67rem "DM Mono", monospace;
+  color: #899080;
+}
+
+.tool h3 {
+  font: 650 1.08rem "Manrope", sans-serif;
+  margin: 17px 0 5px;
+}
+
+.tool p {
+  font-size: .82rem;
+  color: #777d72;
+}
+
+/* PROJECTS */
+
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--line);
+}
+
+.project {
+  padding: 28px 30px 31px 0;
+  border-bottom: 1px solid var(--line);
+  min-height: 235px;
+}
+
+.project:nth-child(even) {
+  padding-left: 30px;
+  border-left: 1px solid var(--line);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  color: #899080;
+  font: .68rem "DM Mono", monospace;
+}
+
+.project h3 {
+  font: 700 1.45rem "Manrope", sans-serif;
+  margin: 24px 0 9px;
+}
+
+.project p {
+  font-size: .88rem;
+  color: #70766c;
+}
+
+.tags {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 17px;
+}
+
+.tags span {
+  font: .64rem "DM Mono", monospace;
+  padding: 5px 8px;
+  background: #e8eadf;
+  color: #56634a;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 17px;
+  font-size: .8rem;
+  font-weight: 600;
+  border-bottom: 1px solid #8c9c7a;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: var(--dark);
+  color: #f5f5ef;
+  padding: 90px 0;
+}
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: end;
+}
+
+.contact-section h2 {
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  margin-top: 23px;
+}
+
+.contact-section p {
+  color: #b3b9ae;
+  margin-top: 17px;
+}
+
+.contact-section .button {
+  border-color: #e7ebdf;
+  color: white;
+}
+
+.contact-section .button.primary {
+  background: var(--green);
+  color: #1c2417;
+  border-color: var(--green);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark);
+  color: #9ba397;
+  border-top: 1px solid #3a4038;
+  padding: 22px 0;
+  font: .68rem "DM Mono", monospace;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* MOBILE */
+
+@media(max-width:760px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 72px 0;
+  }
+
+  .hero-side {
+    justify-self: center;
+    width: 80%;
+  }
+
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .about-layout,
+  .skill-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .project,
+  .project:nth-child(even) {
+    padding: 25px 0;
+    border-left: 0;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:420px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
 </style>
 </head>
+
 <body>
-<nav><b class="grad">&lt;SaiPrasad /&gt;</b>
-<div><a href="#about">About</a><a href="#skills">Skills</a><a href="#ai">AI Tools</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
-<section class="hero" id="home">
-<div class="t">
-<p>👋 Hello, I'm</p>
-<h1><span class="grad">E Saiprasad Dora</span></h1>
-<div class="type" id="type"></div>
-<p>B.Tech CSE student who learns by building. I make AI-powered apps, web projects and problem-solving tools, and I'm aiming for a top software engineering role.</p>
-<div class="btns">
-<a class="btn p" href="#projects">View Projects</a>
-<a class="btn" href="https://github.com/dorasaiprasad77-oss" target="_blank" rel="noopener">GitHub</a>
-<a class="btn" href="https://www.linkedin.com/in/e-saiprasad-dora-6131a2330" target="_blank" rel="noopener">LinkedIn</a>
-</div></div>
-<div>
-<div class="photo" id="photo" title="Click to change photo"><div class="in" id="pin">SD</div></div>
-<input type="file" id="file" accept="image/*" hidden>
+
+<header class="shell topbar">
+  <a class="brand" href="#home">SAI<span>.</span></a>
+
+  <nav class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#tools">AI Toolkit</a>
+    <a href="#projects">Projects</a>
+    <a class="contact-link" href="#contact">Get in touch ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="shell hero" id="home">
+
+  <div>
+    <div class="eyebrow">Computer Science · Developer Portfolio</div>
+
+    <h1>E Saiprasad<br><em>Dora.</em></h1>
+
+    <div class="role" id="role">B.Tech CSE Student</div>
+
+    <p class="intro">
+      I'm a computer science student interested in building useful software,
+      exploring how technology works, and turning ideas into practical projects.
+      Currently learning, experimenting and improving one build at a time.
+    </p>
+
+    <div class="actions">
+      <a class="button primary" href="#projects">Explore my work ↘</a>
+      <a class="button" href="https://github.com/dorasaiprasad77-oss">GitHub ↗</a>
+      <a class="button" href="https://www.linkedin.com/in/e-saiprasad-dora-6131a2330">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <div class="hero-side">
+    <div class="portrait-frame">
+      <img src="https://avatars.githubusercontent.com/u/229964646?v=4"
+           alt="E Saiprasad Dora">
+    </div>
+    <div class="portrait-note">BERHAMPUR, ODISHA · INDIA</div>
+  </div>
+
+</section>
+
+<section class="section" id="about">
+<div class="shell">
+
+  <div class="section-head">
+    <div class="section-no">01 / ABOUT</div>
+    <div>
+      <h2>A little about<br>what I do.</h2>
+      <p class="section-desc">
+        Curiosity first. Then research, code, testing and iteration.
+      </p>
+    </div>
+  </div>
+
+  <div class="about-layout">
+    <p class="about-copy">
+      I'm a <strong>Computer Science Engineering student</strong>
+      who enjoys understanding how systems work beneath the surface.
+      I explore programming, web development and AI-assisted workflows
+      through hands-on projects.
+    </p>
+
+    <div class="facts">
+      <div class="fact"><span>Education</span><span>B.Tech · Computer Science</span></div>
+      <div class="fact"><span>Institution</span><span>NIST University</span></div>
+      <div class="fact"><span>Focus areas</span><span>Development · AI · Security</span></div>
+      <div class="fact"><span>Based in</span><span>Odisha, India</span></div>
+    </div>
+  </div>
+
 </div>
 </section>
-<section id="about" class="rev">
-<h2>About <span class="grad">Me</span></h2>
-<div class="card"><p>I'm a Computer Science Engineering student who loves understanding how things work internally. I build real-world projects in Python, Java, C++ and web technologies, and I use modern AI tools to learn and ship faster. I practise DSA daily and believe in <b>learning by building</b>.</p></div>
-<div class="stats">
-<div class="stat"><b class="grad" data-n="22">0</b><span>Repositories</span></div>
-<div class="stat"><b class="grad" data-n="9">0</b><span>Languages &amp; Tech</span></div>
-<div class="stat"><b class="grad" data-n="6">0</b><span>AI Tools Used</span></div>
-<div class="stat"><b class="grad" data-n="8">0</b><span>Featured Projects</span></div>
+
+<section class="section" id="skills">
+<div class="shell">
+
+  <div class="section-head">
+    <div class="section-no">02 / CAPABILITIES</div>
+    <div>
+      <h2>Tools of the<br>trade.</h2>
+      <p class="section-desc">Languages and technologies I work with.</p>
+    </div>
+  </div>
+
+  <div class="skill-layout">
+    <div>
+      <div class="subhead">Programming languages</div>
+
+      <div id="languages"></div>
+    </div>
+
+    <div>
+      <div class="subhead">Technologies & workflow</div>
+      <div class="tech-list" id="stack"></div>
+    </div>
+  </div>
+
 </div>
 </section>
-<section id="skills" class="rev">
-<h2>Languages &amp; <span class="grad">Skills</span></h2>
-<div class="grid"><div class="card" id="langs"></div>
-<div class="card"><h3 style="margin-bottom:16px">Tech Stack</h3><div class="chips" id="stack"></div></div></div>
+
+<section class="section" id="tools">
+<div class="shell">
+
+  <div class="section-head">
+    <div class="section-no">03 / WORKFLOW</div>
+    <div>
+      <h2>My AI<br>toolkit.</h2>
+    </div>
+  </div>
+
+  <div class="tools-grid" id="ai-tools"></div>
+
+</div>
 </section>
-<section id="ai" class="rev">
-<h2>AI <span class="grad">Tools</span> I Use</h2>
-<div class="grid" id="aitools"></div>
+
+<section class="section" id="projects">
+<div class="shell">
+
+  <div class="section-head">
+    <div class="section-no">04 / SELECTED WORK</div>
+    <div>
+      <h2>Things I've<br>been building.</h2>
+    </div>
+  </div>
+
+  <div class="projects" id="projects-list"></div>
+
+</div>
 </section>
-<section id="projects" class="rev">
-<h2>Top <span class="grad">Projects</span></h2>
-<div class="grid" id="projs"></div>
+
+<section class="contact-section" id="contact">
+<div class="shell contact-inner">
+
+  <div>
+    <div class="eyebrow">05 / CONTACT</div>
+    <h2>Have a project<br>in mind?</h2>
+    <p>Open to internships, collaborations and conversations about technology.</p>
+  </div>
+
+  <div class="actions">
+    <a class="button primary"
+       href="https://www.linkedin.com/in/e-saiprasad-dora-6131a2330">
+       Connect on LinkedIn ↗
+    </a>
+
+    <a class="button"
+       href="https://github.com/dorasaiprasad77-oss?tab=repositories">
+       Browse repositories ↗
+    </a>
+  </div>
+
+</div>
 </section>
-<section id="contact" class="contact rev">
-<h2>Let's <span class="grad">Connect</span></h2>
-<p>Open to internships, collaborations and learning opportunities.</p>
-<div class="btns" style="justify-content:center">
-<a class="btn p" href="https://www.linkedin.com/in/e-saiprasad-dora-6131a2330" target="_blank" rel="noopener">Message on LinkedIn</a>
-<a class="btn" href="https://github.com/dorasaiprasad77-oss?tab=repositories" target="_blank" rel="noopener">All Repositories</a>
-</div></section>
-<footer>© 2026 E Saiprasad Dora · Code + Debug + Repeat</footer>
+
+</main>
+
+<footer>
+<div class="shell footer-inner">
+  <span>© <span id="year"></span> E Saiprasad Dora</span>
+  <span>DESIGNED WITH INTENTION · BUILT WITH CODE</span>
+</div>
+</footer>
+
 <script>
-// ===== EDIT YOUR DATA HERE =====
-const PHOTO = "https://avatars.githubusercontent.com/u/229964646?v=4";
-const GH = "https://github.com/dorasaiprasad77-oss/";
-const roles = ["B.Tech CSE Student", "Web Developer", "AI Project Builder", "DSA Problem Solver"];
-const langs = [["Python", 80], ["Java", 70], ["C++", 75], ["JavaScript", 72], ["HTML & CSS", 88], ["C", 70]];
-const stack = ["React", "Tailwind CSS", "Node.js", "Git", "GitHub", "Figma", "VS Code", "DSA", "OOP"];
-const ai = [
-  ["🤖", "Claude", "Coding help, debugging, learning concepts"],
-  ["💬", "ChatGPT", "Brainstorming & explanations"],
-  ["🧑‍✈️", "GitHub Copilot", "AI pair programming in the editor"],
-  ["✨", "Gemini", "Research & quick prototyping"],
-  ["🎨", "AI Image Tools", "Design inspiration & assets"],
-  ["🧠", "Prompt Engineering", "Writing precise prompts for better results"]
-];
-const projs = [
-  ["🌾", "AgroVision", "AI-based crop and species identification app that helps farmers recognise plants.", ["Python", "AI/ML"], "https://github.com/dorasaiprasad77-oss?tab=repositories"],
-  ["🎨", "PicAura", "Image enhancement and processing tool to improve photo quality.", ["Image Processing", "Python"], "https://github.com/dorasaiprasad77-oss?tab=repositories"],
-  ["🔐", "PassNest", "Secure password manager to store and protect credentials.", ["Security", "Java"], "https://github.com/dorasaiprasad77-oss?tab=repositories"],
-  ["🎙️", "Jarvis AI", "Voice assistant that listens, plays YouTube music, and tells date and time.", ["Python", "Speech AI"], GH + "jarves-ai-"],
-  ["📡", "NIST 5G Dashboard", "Dashboard for visualising 5G network data.", ["Web", "Dashboard"], GH + "nist-5g-dashboard-"],
-  ["📷", "5G Camera Dashboard", "Camera monitoring dashboard built around 5G connectivity.", ["Web", "IoT"], GH + "5g-camera-dashbord"],
-  ["🏨", "Hotel Management", "Hotel management system built with C++ and OOP concepts.", ["C++", "OOP"], GH + "Hotel-management-management-"],
-  ["🌐", "My Portfolio", "This personal portfolio website.", ["HTML", "CSS", "JS"], GH + "projects"]
+const roles = [
+  "B.Tech CSE Student",
+  "Web Developer",
+  "AI Project Builder",
+  "Problem Solver"
 ];
 
-// DOM refs (avoid relying on id globals)
-const pin = document.getElementById("pin");
-const photo = document.getElementById("photo");
-const file = document.getElementById("file");
-const typeEl = document.getElementById("type");
-const langsEl = document.getElementById("langs");
-const stackEl = document.getElementById("stack");
-const aitoolsEl = document.getElementById("aitools");
-const projsEl = document.getElementById("projs");
+const languages = [
+  ["Python",80],
+  ["Java",70],
+  ["C++",75],
+  ["JavaScript",72],
+  ["HTML & CSS",88],
+  ["C",70]
+];
 
-// Photo: GitHub avatar, localStorage override, click-to-upload
-function setImg(src) {
-  const i = new Image();
-  i.alt = "Sai Prasad";
-  i.onload = () => { pin.textContent = ""; pin.appendChild(i); };
-  i.onerror = () => { pin.textContent = "SD"; };
-  i.src = src;
+const stack = [
+  "React","Tailwind CSS","Node.js",
+  "Git","GitHub","Figma","VS Code","DSA","OOP"
+];
+
+const aiTools = [
+  ["01","Claude","Coding support and debugging"],
+  ["02","ChatGPT","Brainstorming and explanations"],
+  ["03","GitHub Copilot","AI-assisted programming"],
+  ["04","Gemini","Research and prototyping"],
+  ["05","AI Image Tools","Visual exploration"],
+  ["06","Prompt Engineering","Writing precise AI instructions"]
+];
+
+const projects = [
+  ["01","AgroVision","AI-based crop and species identification concept.",["Python","AI / ML"],"https://github.com/dorasaiprasad77-oss?tab=repositories"],
+  ["02","PicAura","Image enhancement and processing tool.",["Python","Image Processing"],"https://github.com/dorasaiprasad77-oss?tab=repositories"],
+  ["03","PassNest","Password manager project.",["Java","Security"],"https://github.com/dorasaiprasad77-oss?tab=repositories"],
+  ["04","Jarvis AI","Voice assistant with basic utility features.",["Python","Speech"],"https://github.com/dorasaiprasad77-oss/jarves-ai-"],
+  ["05","NIST 5G Dashboard","Dashboard for visualising 5G network information.",["Web","Dashboard"],"https://github.com/dorasaiprasad77-oss/nist-5g-dashboard-"],
+  ["06","5G Camera Dashboard","Camera monitoring dashboard.",["Web","IoT"],"https://github.com/dorasaiprasad77-oss/5g-camera-dashbord"],
+  ["07","Hotel Management","C++ hotel management project.",["C++","OOP"],"https://github.com/dorasaiprasad77-oss?tab=repositories"],
+  ["08","Personal Portfolio","HTML, CSS and JavaScript portfolio.",["HTML","CSS","JavaScript"],"https://github.com/dorasaiprasad77-oss?tab=repositories"]
+];
+
+// Languages
+languages.forEach(([name,level]) => {
+  document.getElementById("languages").innerHTML += `
+    <div class="skill-row">
+      <div class="skill-meta">
+        <span>${name}</span>
+        <span>${level}%</span>
+      </div>
+      <div class="track">
+        <i style="--level:${level}%"></i>
+      </div>
+    </div>
+  `;
+});
+
+// Technologies
+stack.forEach(name => {
+  document.getElementById("stack").innerHTML +=
+    `<span class="tech">${name}</span>`;
+});
+
+// AI tools
+aiTools.forEach(([number,name,description]) => {
+  document.getElementById("ai-tools").innerHTML += `
+    <article class="tool">
+      <small>TOOL / ${number}</small>
+      <h3>${name}</h3>
+      <p>${description}</p>
+    </article>
+  `;
+});
+
+// Projects
+projects.forEach(([number,name,description,tags,url]) => {
+  document.getElementById("projects-list").innerHTML += `
+    <article class="project">
+      <div class="project-top">
+        <span>PROJECT / ${number}</span>
+        <span>↗</span>
+      </div>
+      <h3>${name}</h3>
+      <p>${description}</p>
+      <div class="tags">
+        ${tags.map(tag => `<span>${tag}</span>`).join("")}
+      </div>
+      <a href="${url}" target="_blank" rel="noopener">
+        View repository ↗
+      </a>
+    </article>
+  `;
+});
+
+// Typing animation
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeRole() {
+  const current = roles[roleIndex];
+  charIndex += deleting ? -1 : 1;
+
+  document.getElementById("role").textContent =
+    current.slice(0,charIndex) + "|";
+
+  let delay = deleting ? 40 : 80;
+
+  if (!deleting && charIndex === current.length) {
+    deleting = true;
+    delay = 1200;
+  } else if (deleting && charIndex === 0) {
+    deleting = false;
+    roleIndex = (roleIndex + 1) % roles.length;
+  }
+
+  setTimeout(typeRole,delay);
 }
-setImg(PHOTO);
-try {
-  const s = localStorage.getItem("photo");
-  if (s) setImg(s);
-} catch (e) {}
-photo.addEventListener("click", () => file.click());
-file.addEventListener("change", e => {
-  const f = e.target.files[0];
-  if (!f) return;
-  const r = new FileReader();
-  r.onload = () => {
-    setImg(r.result);
-    try { localStorage.setItem("photo", r.result); } catch (e) {}
-  };
-  r.readAsDataURL(f);
-});
 
-// Typing effect
-let ri = 0, ci = 0, del = false;
-(function tick() {
-  const w = roles[ri];
-  ci += del ? -1 : 1;
-  typeEl.textContent = w.slice(0, ci) + "|";
-  let d = del ? 40 : 90;
-  if (!del && ci === w.length) { del = true; d = 1400; }
-  else if (del && ci === 0) { del = false; ri = (ri + 1) % roles.length; d = 300; }
-  setTimeout(tick, d);
-})();
-
-// Render content
-langs.forEach(([n, v]) => {
-  langsEl.insertAdjacentHTML("beforeend",
-    `<div class="skill"><div><span>${n}</span><span>${v}%</span></div><div class="bar"><i data-w="${v}"></i></div></div>`);
-});
-stack.forEach(s => stackEl.insertAdjacentHTML("beforeend", `<span class="chip">${s}</span>`));
-ai.forEach(([ic, n, d]) => {
-  aitoolsEl.insertAdjacentHTML("beforeend",
-    `<div class="card proj"><div class="ic">${ic}</div><h3>${n}</h3><p>${d}</p></div>`);
-});
-projs.forEach(([ic, n, d, t, l]) => {
-  projsEl.insertAdjacentHTML("beforeend",
-    `<div class="card proj"><div class="ic">${ic}</div><h3>${n}</h3><p>${d}</p><div class="tags">${t.map(x => `<span>${x}</span>`).join("")}</div><a href="${l}" target="_blank" rel="noopener">View on GitHub →</a></div>`);
-});
-
-// Scroll reveal + bars + counters (with fallback so preview never stays blank)
-function activate(el) {
-  el.classList.remove("pending");
-  el.classList.add("on");
-  el.querySelectorAll(".bar i").forEach(b => { b.style.width = b.dataset.w + "%"; });
-  el.querySelectorAll("[data-n]").forEach(c => {
-    if (c.dataset.done) return;
-    c.dataset.done = "1";
-    let n = 0, m = +c.dataset.n;
-    const t = setInterval(() => {
-      c.textContent = ++n + (n === m ? "+" : "");
-      if (n >= m) clearInterval(t);
-    }, 60);
-  });
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  typeRole();
 }
 
-document.querySelectorAll(".rev").forEach(s => s.classList.add("pending"));
-
-if ("IntersectionObserver" in window) {
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      activate(e.target);
-      io.unobserve(e.target);
-    });
-  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-  document.querySelectorAll(".rev").forEach(s => io.observe(s));
-  // Safety: if observer never fires (some previews), show everything after 1.2s
-  setTimeout(() => document.querySelectorAll(".rev.pending").forEach(activate), 1200);
-} else {
-  document.querySelectorAll(".rev").forEach(activate);
-}
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
+
 </body>
 </html>
